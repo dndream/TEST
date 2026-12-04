@@ -1,0 +1,31 @@
+{
+  "exemptPaths": [
+    "src/",
+    "test/",
+    "docs/reference/"
+  ],
+  "watchedDocs": {
+    "CLAUDE.md": {
+      "chars": 12000
+    },
+    "AGENTS.md": {
+      "chars": 12000
+    },
+    "HANDOVER.md": {
+      "chars": 18000,
+      "lines": 250
+    }
+  },
+  "memoryCap": {
+    "chars": 1500,
+    "lines": 25
+  },
+  "unsolicitedMarkdownAction": "ask",
+  "preCompactCooldownSeconds": 90,
+  "preCompactMaxConsecutiveBlocks": 2,
+  "readBeforeEdit": {
+    "enabled": true,
+    "resetOnCompact": true,
+    "requireFullRead": false
+  }
+}

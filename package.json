@@ -1,0 +1,41 @@
+{
+  "name": "claude-guard-hooks",
+  "version": "2.0.2",
+  "description": "Zero-dependency Claude Code guard hooks to curb doc bloat, unsolicited markdown sprawl, rapid auto-compaction loops, and stale blind edits.",
+  "license": "MIT",
+  "type": "commonjs",
+  "bin": {
+    "claude-doc-guard": "./hooks/doc-guard.js",
+    "claude-pre-compact-guard": "./hooks/pre-compact-guard.js",
+    "claude-read-before-edit": "./hooks/read-before-edit.js"
+  },
+  "files": [
+    "hooks/",
+    "lib/",
+    "examples/",
+    "guard-config.example.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node test/run_tests.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dndream/TEST.git"
+  },
+  "bugs": {
+    "url": "https://github.com/dndream/TEST/issues"
+  },
+  "homepage": "https://github.com/dndream/TEST#readme",
+  "keywords": [
+    "claude-code",
+    "hooks",
+    "ai-agents",
+    "guardrails",
+    "developer-tools"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
